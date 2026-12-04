@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SPA Demo — Practical Work 5</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Digital Art Gallery</h1>
+        <p>Демонстрація SPA-архітектури</p>
+
+        <div class="timer-box">
+            Час сесії: <span id="timer">0</span> сек.
+        </div>
+    </header>
+
+    <nav id="navigation">
+        <a href="#catalog" class="nav-link active">Каталог</a>
+        <a href="#details" class="nav-link">Про проєкт</a>
+        <a href="#feedback" class="nav-link">Зворотний зв'язок</a>
+    </nav>
+
+    <main>
+        <section id="catalog" class="page-section">
+            <h2>Каталог</h2>
+            <p>Ласкаво просимо до Digital Art Gallery!</p>
+            <p>Це демонстраційний розділ SPA-додатку.</p>
+        </section>
+
+        <section id="details" class="page-section is-hidden">
+            <h2>Про проєкт</h2>
+            <p>Цей проєкт демонструє принцип роботи
+            односторінкового веб-додатку (SPA).</p>
+            <p>Навігація відбувається без перезавантаження сторінки.</p>
+        </section>
+
+        <section id="feedback" class="page-section is-hidden">
+            <h2>Зворотний зв'язок</h2>
+
+            <form id="feedback-form">
+                <label for="name">Ваше ім'я:</label>
+                <input type="text" id="name" placeholder="Введіть ім'я" required>
+
+                <label for="email">Електронна пошта:</label>
+                <input type="email" id="email" placeholder="Введіть email" required>
+
+                <label for="message">Повідомлення:</label>
+                <textarea id="message" placeholder="Ваше повідомлення" required></textarea>
+
+                <button type="submit">Надіслати</button>
+            </form>
+
+            <p id="form-result"></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Практична робота №5 | SPA Architecture</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
